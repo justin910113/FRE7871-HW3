@@ -1,0 +1,60 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- OS / Editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Logs / temp ---
+*.log
+*.tmp
+
+# --- Secrets / local config ---
+*.env
+.env
+.envrc
+*.key
+*.pem
+*.crt
+
+# --- Data & outputs (keep folders, ignore contents) ---
+data/*
+!data/.gitkeep
+
+outputs/**
+reports/figures/**
+reports/tables/**
+# If you want to keep a placeholder file in empty dirs, un-ignore it:
+!reports/figures/.gitkeep
+!reports/tables/.gitkeep
+
+# --- Large/derived artifacts ---
+*.zip
+*.tar.gz
+*.gz
+*.bak
+
+# Optional: generated documents (uncomment to ignore)
+# reports/*.pdf
+# reports/**/*.pdf
+# reports/*.pptx
+# reports/**/*.pptx

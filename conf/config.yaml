@@ -1,0 +1,35 @@
+timezone: "America/New_York"
+event_date: null    # e.g., "2025-03-10"
+pre_days: 10
+post_days: 10
+engagement_weight: true
+weight_formula: "1 + log(1 + likes + retweets + quotes)"
+weight_cap_per_user_per_day: 20.0
+winsor_lower: 0.01
+winsor_upper: 0.99
+languages: ["en"]
+kre_ticker: "KRE"
+bank_tickers:
+  - "ZION"
+  - "CFG"
+  - "KEY"
+  - "RF"
+  - "TFC"
+  - "FITB"
+  - "HBAN"
+  - "FHN"
+  - "PNFP"
+  - "CMA"
+controls:
+  - "SPY"
+  - "^VIX"
+topics:
+  liquidity: ["liquidity","LCR","HQLA","facility","BTFP","discount window","term funding"]
+  deposit_flight: ["deposit","outflow","flight","withdrawal","run","bank run","run on"]
+  unrealized_losses: ["HTM","AFS","AOCI","duration loss","mark to market","unrealized","OCI"]
+  capital: ["tier 1","CET1","capital","leverage ratio"]
+  regulation: ["FDIC","Fed","OCC","supervision","regulation","Basel"]
+  risk: ["interest rate risk","duration","hedge","swap","ALM","liability","maturity"]
+out_dir: "outputs"
+figures_dir: "reports/figures"
+tables_dir: "reports/tables"
